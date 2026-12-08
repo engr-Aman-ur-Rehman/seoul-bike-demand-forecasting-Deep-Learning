@@ -1,0 +1,134 @@
+[
+  {
+    "index": 0,
+    "feature_name": "temperature_c"
+  },
+  {
+    "index": 1,
+    "feature_name": "humidity_pct"
+  },
+  {
+    "index": 2,
+    "feature_name": "wind_speed_ms"
+  },
+  {
+    "index": 3,
+    "feature_name": "visibility_10m"
+  },
+  {
+    "index": 4,
+    "feature_name": "solar_radiation_mj"
+  },
+  {
+    "index": 5,
+    "feature_name": "log_rainfall"
+  },
+  {
+    "index": 6,
+    "feature_name": "log_snowfall"
+  },
+  {
+    "index": 7,
+    "feature_name": "hour_sin"
+  },
+  {
+    "index": 8,
+    "feature_name": "hour_cos"
+  },
+  {
+    "index": 9,
+    "feature_name": "hour_sin_k2"
+  },
+  {
+    "index": 10,
+    "feature_name": "hour_cos_k2"
+  },
+  {
+    "index": 11,
+    "feature_name": "hour_sin_k3"
+  },
+  {
+    "index": 12,
+    "feature_name": "hour_cos_k3"
+  },
+  {
+    "index": 13,
+    "feature_name": "hour_sin_k4"
+  },
+  {
+    "index": 14,
+    "feature_name": "hour_cos_k4"
+  },
+  {
+    "index": 15,
+    "feature_name": "dow_sin"
+  },
+  {
+    "index": 16,
+    "feature_name": "dow_cos"
+  },
+  {
+    "index": 17,
+    "feature_name": "month_sin"
+  },
+  {
+    "index": 18,
+    "feature_name": "month_cos"
+  },
+  {
+    "index": 19,
+    "feature_name": "is_weekend"
+  },
+  {
+    "index": 20,
+    "feature_name": "is_holiday"
+  },
+  {
+    "index": 21,
+    "feature_name": "is_functioning"
+  },
+  {
+    "index": 22,
+    "feature_name": "is_morning_rush"
+  },
+  {
+    "index": 23,
+    "feature_name": "is_evening_rush"
+  },
+  {
+    "index": 24,
+    "feature_name": "is_leisure_peak"
+  },
+  {
+    "index": 25,
+    "feature_name": "is_raining"
+  },
+  {
+    "index": 26,
+    "feature_name": "is_snowing"
+  },
+  {
+    "index": 27,
+    "feature_name": "visibility_capped_flag"
+  },
+  {
+    "index": 28,
+    "feature_name": "is_daylight"
+  },
+  {
+    "index": 29,
+    "feature_name": "humidity_imputed_flag"
+  },
+  {
+    "index": 30,
+    "feature_name": "season_spring"
+  },
+  {
+    "index": 31,
+    "feature_name": "season_summer"
+  },
+  {
+    "index": 32,
+    "feature_name": "season_autumn"
+  }
+]

@@ -1,0 +1,821 @@
+[
+  {
+    "slice_dimension": "seasons",
+    "slice_name": "Winter",
+    "sample_count": 360,
+    "model": "SeasonalNaive",
+    "mae": 85.3,
+    "rmse": 117.01,
+    "mean_bias": 30.92
+  },
+  {
+    "slice_dimension": "seasons",
+    "slice_name": "Winter",
+    "sample_count": 360,
+    "model": "RidgeRegression",
+    "mae": 77.13,
+    "rmse": 105.05,
+    "mean_bias": 15.92
+  },
+  {
+    "slice_dimension": "seasons",
+    "slice_name": "Winter",
+    "sample_count": 360,
+    "model": "HistGradientBoosting",
+    "mae": 46.34,
+    "rmse": 65.56,
+    "mean_bias": 31.61
+  },
+  {
+    "slice_dimension": "seasons",
+    "slice_name": "Winter",
+    "sample_count": 360,
+    "model": "DeepMLP",
+    "mae": 53.59,
+    "rmse": 75.8,
+    "mean_bias": 27.38
+  },
+  {
+    "slice_dimension": "seasons",
+    "slice_name": "Winter",
+    "sample_count": 360,
+    "model": "TabularResNet",
+    "mae": 59.35,
+    "rmse": 83.85,
+    "mean_bias": 41.07
+  },
+  {
+    "slice_dimension": "seasons",
+    "slice_name": "Winter",
+    "sample_count": 360,
+    "model": "StackedLSTM",
+    "mae": 41.29,
+    "rmse": 62.7,
+    "mean_bias": 14.74
+  },
+  {
+    "slice_dimension": "seasons",
+    "slice_name": "Winter",
+    "sample_count": 360,
+    "model": "CNNLSTMAttention",
+    "mae": 41.89,
+    "rmse": 62.01,
+    "mean_bias": 23.6
+  },
+  {
+    "slice_dimension": "seasons",
+    "slice_name": "Spring",
+    "sample_count": 408,
+    "model": "SeasonalNaive",
+    "mae": 342.65,
+    "rmse": 464.45,
+    "mean_bias": -299.2
+  },
+  {
+    "slice_dimension": "seasons",
+    "slice_name": "Spring",
+    "sample_count": 408,
+    "model": "RidgeRegression",
+    "mae": 307.41,
+    "rmse": 419.32,
+    "mean_bias": -284.25
+  },
+  {
+    "slice_dimension": "seasons",
+    "slice_name": "Spring",
+    "sample_count": 408,
+    "model": "HistGradientBoosting",
+    "mae": 155.22,
+    "rmse": 224.75,
+    "mean_bias": -82.82
+  },
+  {
+    "slice_dimension": "seasons",
+    "slice_name": "Spring",
+    "sample_count": 408,
+    "model": "DeepMLP",
+    "mae": 132.45,
+    "rmse": 192.91,
+    "mean_bias": -51.14
+  },
+  {
+    "slice_dimension": "seasons",
+    "slice_name": "Spring",
+    "sample_count": 408,
+    "model": "TabularResNet",
+    "mae": 105.28,
+    "rmse": 169.58,
+    "mean_bias": -20.64
+  },
+  {
+    "slice_dimension": "seasons",
+    "slice_name": "Spring",
+    "sample_count": 408,
+    "model": "StackedLSTM",
+    "mae": 112.51,
+    "rmse": 167.95,
+    "mean_bias": -59.54
+  },
+  {
+    "slice_dimension": "seasons",
+    "slice_name": "Spring",
+    "sample_count": 408,
+    "model": "CNNLSTMAttention",
+    "mae": 119.52,
+    "rmse": 177.88,
+    "mean_bias": -67.63
+  },
+  {
+    "slice_dimension": "seasons",
+    "slice_name": "Summer",
+    "sample_count": 408,
+    "model": "SeasonalNaive",
+    "mae": 353.54,
+    "rmse": 567.29,
+    "mean_bias": 267.11
+  },
+  {
+    "slice_dimension": "seasons",
+    "slice_name": "Summer",
+    "sample_count": 408,
+    "model": "RidgeRegression",
+    "mae": 310.91,
+    "rmse": 455.57,
+    "mean_bias": 55.14
+  },
+  {
+    "slice_dimension": "seasons",
+    "slice_name": "Summer",
+    "sample_count": 408,
+    "model": "HistGradientBoosting",
+    "mae": 149.74,
+    "rmse": 246.51,
+    "mean_bias": 17.12
+  },
+  {
+    "slice_dimension": "seasons",
+    "slice_name": "Summer",
+    "sample_count": 408,
+    "model": "DeepMLP",
+    "mae": 167.25,
+    "rmse": 240.78,
+    "mean_bias": 30.21
+  },
+  {
+    "slice_dimension": "seasons",
+    "slice_name": "Summer",
+    "sample_count": 408,
+    "model": "TabularResNet",
+    "mae": 180.18,
+    "rmse": 257.61,
+    "mean_bias": 91.3
+  },
+  {
+    "slice_dimension": "seasons",
+    "slice_name": "Summer",
+    "sample_count": 408,
+    "model": "StackedLSTM",
+    "mae": 157.79,
+    "rmse": 240.33,
+    "mean_bias": 41.26
+  },
+  {
+    "slice_dimension": "seasons",
+    "slice_name": "Summer",
+    "sample_count": 408,
+    "model": "CNNLSTMAttention",
+    "mae": 164.11,
+    "rmse": 247.25,
+    "mean_bias": -6.21
+  },
+  {
+    "slice_dimension": "seasons",
+    "slice_name": "Autumn",
+    "sample_count": 384,
+    "model": "SeasonalNaive",
+    "mae": 251.35,
+    "rmse": 359.02,
+    "mean_bias": 123.21
+  },
+  {
+    "slice_dimension": "seasons",
+    "slice_name": "Autumn",
+    "sample_count": 384,
+    "model": "RidgeRegression",
+    "mae": 178.82,
+    "rmse": 277.83,
+    "mean_bias": 35.81
+  },
+  {
+    "slice_dimension": "seasons",
+    "slice_name": "Autumn",
+    "sample_count": 384,
+    "model": "HistGradientBoosting",
+    "mae": 100.6,
+    "rmse": 182.18,
+    "mean_bias": -7.33
+  },
+  {
+    "slice_dimension": "seasons",
+    "slice_name": "Autumn",
+    "sample_count": 384,
+    "model": "DeepMLP",
+    "mae": 127.97,
+    "rmse": 216.93,
+    "mean_bias": 39.47
+  },
+  {
+    "slice_dimension": "seasons",
+    "slice_name": "Autumn",
+    "sample_count": 384,
+    "model": "TabularResNet",
+    "mae": 149.97,
+    "rmse": 242.41,
+    "mean_bias": 115.51
+  },
+  {
+    "slice_dimension": "seasons",
+    "slice_name": "Autumn",
+    "sample_count": 384,
+    "model": "StackedLSTM",
+    "mae": 114.06,
+    "rmse": 211.43,
+    "mean_bias": 28.42
+  },
+  {
+    "slice_dimension": "seasons",
+    "slice_name": "Autumn",
+    "sample_count": 384,
+    "model": "CNNLSTMAttention",
+    "mae": 104.49,
+    "rmse": 194.24,
+    "mean_bias": -4.59
+  },
+  {
+    "slice_dimension": "operational_slice",
+    "slice_name": "Evening Rush (17-20h)",
+    "sample_count": 188,
+    "model": "SeasonalNaive",
+    "mae": 515.89,
+    "rmse": 731.2,
+    "mean_bias": 147.78
+  },
+  {
+    "slice_dimension": "operational_slice",
+    "slice_name": "Evening Rush (17-20h)",
+    "sample_count": 188,
+    "model": "RidgeRegression",
+    "mae": 383.74,
+    "rmse": 527.86,
+    "mean_bias": -90.42
+  },
+  {
+    "slice_dimension": "operational_slice",
+    "slice_name": "Evening Rush (17-20h)",
+    "sample_count": 188,
+    "model": "HistGradientBoosting",
+    "mae": 180.95,
+    "rmse": 266.66,
+    "mean_bias": -29.02
+  },
+  {
+    "slice_dimension": "operational_slice",
+    "slice_name": "Evening Rush (17-20h)",
+    "sample_count": 188,
+    "model": "DeepMLP",
+    "mae": 211.09,
+    "rmse": 298.37,
+    "mean_bias": 11.09
+  },
+  {
+    "slice_dimension": "operational_slice",
+    "slice_name": "Evening Rush (17-20h)",
+    "sample_count": 188,
+    "model": "TabularResNet",
+    "mae": 202.16,
+    "rmse": 291.97,
+    "mean_bias": 101.66
+  },
+  {
+    "slice_dimension": "operational_slice",
+    "slice_name": "Evening Rush (17-20h)",
+    "sample_count": 188,
+    "model": "StackedLSTM",
+    "mae": 210.94,
+    "rmse": 311.94,
+    "mean_bias": 17.75
+  },
+  {
+    "slice_dimension": "operational_slice",
+    "slice_name": "Evening Rush (17-20h)",
+    "sample_count": 188,
+    "model": "CNNLSTMAttention",
+    "mae": 198.64,
+    "rmse": 282.48,
+    "mean_bias": -46.97
+  },
+  {
+    "slice_dimension": "operational_slice",
+    "slice_name": "Midday / Afternoon (10-16h)",
+    "sample_count": 441,
+    "model": "SeasonalNaive",
+    "mae": 273.26,
+    "rmse": 362.67,
+    "mean_bias": 14.58
+  },
+  {
+    "slice_dimension": "operational_slice",
+    "slice_name": "Midday / Afternoon (10-16h)",
+    "sample_count": 441,
+    "model": "RidgeRegression",
+    "mae": 235.3,
+    "rmse": 339.62,
+    "mean_bias": -39.59
+  },
+  {
+    "slice_dimension": "operational_slice",
+    "slice_name": "Midday / Afternoon (10-16h)",
+    "sample_count": 441,
+    "model": "HistGradientBoosting",
+    "mae": 102.93,
+    "rmse": 162.04,
+    "mean_bias": 17.02
+  },
+  {
+    "slice_dimension": "operational_slice",
+    "slice_name": "Midday / Afternoon (10-16h)",
+    "sample_count": 441,
+    "model": "DeepMLP",
+    "mae": 117.22,
+    "rmse": 179.01,
+    "mean_bias": 17.64
+  },
+  {
+    "slice_dimension": "operational_slice",
+    "slice_name": "Midday / Afternoon (10-16h)",
+    "sample_count": 441,
+    "model": "TabularResNet",
+    "mae": 121.03,
+    "rmse": 176.81,
+    "mean_bias": 73.22
+  },
+  {
+    "slice_dimension": "operational_slice",
+    "slice_name": "Midday / Afternoon (10-16h)",
+    "sample_count": 441,
+    "model": "StackedLSTM",
+    "mae": 114.8,
+    "rmse": 187.49,
+    "mean_bias": 11.31
+  },
+  {
+    "slice_dimension": "operational_slice",
+    "slice_name": "Midday / Afternoon (10-16h)",
+    "sample_count": 441,
+    "model": "CNNLSTMAttention",
+    "mae": 113.25,
+    "rmse": 191.77,
+    "mean_bias": 1.79
+  },
+  {
+    "slice_dimension": "operational_slice",
+    "slice_name": "Morning Rush (07-09h)",
+    "sample_count": 141,
+    "model": "SeasonalNaive",
+    "mae": 284.34,
+    "rmse": 433.35,
+    "mean_bias": 28.24
+  },
+  {
+    "slice_dimension": "operational_slice",
+    "slice_name": "Morning Rush (07-09h)",
+    "sample_count": 141,
+    "model": "RidgeRegression",
+    "mae": 365.15,
+    "rmse": 498.93,
+    "mean_bias": -0.94
+  },
+  {
+    "slice_dimension": "operational_slice",
+    "slice_name": "Morning Rush (07-09h)",
+    "sample_count": 141,
+    "model": "HistGradientBoosting",
+    "mae": 210.46,
+    "rmse": 328.56,
+    "mean_bias": -67.63
+  },
+  {
+    "slice_dimension": "operational_slice",
+    "slice_name": "Morning Rush (07-09h)",
+    "sample_count": 141,
+    "model": "DeepMLP",
+    "mae": 182.76,
+    "rmse": 272.27,
+    "mean_bias": 28.02
+  },
+  {
+    "slice_dimension": "operational_slice",
+    "slice_name": "Morning Rush (07-09h)",
+    "sample_count": 141,
+    "model": "TabularResNet",
+    "mae": 194.61,
+    "rmse": 307.18,
+    "mean_bias": 62.44
+  },
+  {
+    "slice_dimension": "operational_slice",
+    "slice_name": "Morning Rush (07-09h)",
+    "sample_count": 141,
+    "model": "StackedLSTM",
+    "mae": 151.65,
+    "rmse": 250.41,
+    "mean_bias": 20.63
+  },
+  {
+    "slice_dimension": "operational_slice",
+    "slice_name": "Morning Rush (07-09h)",
+    "sample_count": 141,
+    "model": "CNNLSTMAttention",
+    "mae": 157.36,
+    "rmse": 265.44,
+    "mean_bias": 9.85
+  },
+  {
+    "slice_dimension": "operational_slice",
+    "slice_name": "Night / Early Morning",
+    "sample_count": 630,
+    "model": "SeasonalNaive",
+    "mae": 176.6,
+    "rmse": 302.85,
+    "mean_bias": 17.23
+  },
+  {
+    "slice_dimension": "operational_slice",
+    "slice_name": "Night / Early Morning",
+    "sample_count": 630,
+    "model": "RidgeRegression",
+    "mae": 147.65,
+    "rmse": 239.75,
+    "mean_bias": -59.14
+  },
+  {
+    "slice_dimension": "operational_slice",
+    "slice_name": "Night / Early Morning",
+    "sample_count": 630,
+    "model": "HistGradientBoosting",
+    "mae": 86.95,
+    "rmse": 146.86,
+    "mean_bias": -21.76
+  },
+  {
+    "slice_dimension": "operational_slice",
+    "slice_name": "Night / Early Morning",
+    "sample_count": 630,
+    "model": "DeepMLP",
+    "mae": 89.21,
+    "rmse": 139.82,
+    "mean_bias": -4.33
+  },
+  {
+    "slice_dimension": "operational_slice",
+    "slice_name": "Night / Early Morning",
+    "sample_count": 630,
+    "model": "TabularResNet",
+    "mae": 97.24,
+    "rmse": 159.88,
+    "mean_bias": 33.22
+  },
+  {
+    "slice_dimension": "operational_slice",
+    "slice_name": "Night / Early Morning",
+    "sample_count": 630,
+    "model": "StackedLSTM",
+    "mae": 73.65,
+    "rmse": 118.71,
+    "mean_bias": -1.79
+  },
+  {
+    "slice_dimension": "operational_slice",
+    "slice_name": "Night / Early Morning",
+    "sample_count": 630,
+    "model": "CNNLSTMAttention",
+    "mae": 74.48,
+    "rmse": 114.97,
+    "mean_bias": -19.39
+  },
+  {
+    "slice_dimension": "operational_slice",
+    "slice_name": "System Closure",
+    "sample_count": 48,
+    "model": "SeasonalNaive",
+    "mae": 0.0,
+    "rmse": 0.0,
+    "mean_bias": 0.0
+  },
+  {
+    "slice_dimension": "operational_slice",
+    "slice_name": "System Closure",
+    "sample_count": 48,
+    "model": "RidgeRegression",
+    "mae": 0.0,
+    "rmse": 0.0,
+    "mean_bias": 0.0
+  },
+  {
+    "slice_dimension": "operational_slice",
+    "slice_name": "System Closure",
+    "sample_count": 48,
+    "model": "HistGradientBoosting",
+    "mae": 0.0,
+    "rmse": 0.0,
+    "mean_bias": 0.0
+  },
+  {
+    "slice_dimension": "operational_slice",
+    "slice_name": "System Closure",
+    "sample_count": 48,
+    "model": "DeepMLP",
+    "mae": 0.0,
+    "rmse": 0.0,
+    "mean_bias": 0.0
+  },
+  {
+    "slice_dimension": "operational_slice",
+    "slice_name": "System Closure",
+    "sample_count": 48,
+    "model": "TabularResNet",
+    "mae": 0.0,
+    "rmse": 0.0,
+    "mean_bias": 0.0
+  },
+  {
+    "slice_dimension": "operational_slice",
+    "slice_name": "System Closure",
+    "sample_count": 48,
+    "model": "StackedLSTM",
+    "mae": 0.0,
+    "rmse": 0.0,
+    "mean_bias": 0.0
+  },
+  {
+    "slice_dimension": "operational_slice",
+    "slice_name": "System Closure",
+    "sample_count": 48,
+    "model": "CNNLSTMAttention",
+    "mae": 0.0,
+    "rmse": 0.0,
+    "mean_bias": 0.0
+  },
+  {
+    "slice_dimension": "operational_slice",
+    "slice_name": "Weekend Commute Window",
+    "sample_count": 112,
+    "model": "SeasonalNaive",
+    "mae": 378.83,
+    "rmse": 525.76,
+    "mean_bias": -33.02
+  },
+  {
+    "slice_dimension": "operational_slice",
+    "slice_name": "Weekend Commute Window",
+    "sample_count": 112,
+    "model": "RidgeRegression",
+    "mae": 252.59,
+    "rmse": 371.64,
+    "mean_bias": -19.15
+  },
+  {
+    "slice_dimension": "operational_slice",
+    "slice_name": "Weekend Commute Window",
+    "sample_count": 112,
+    "model": "HistGradientBoosting",
+    "mae": 141.72,
+    "rmse": 230.28,
+    "mean_bias": 26.39
+  },
+  {
+    "slice_dimension": "operational_slice",
+    "slice_name": "Weekend Commute Window",
+    "sample_count": 112,
+    "model": "DeepMLP",
+    "mae": 154.99,
+    "rmse": 218.32,
+    "mean_bias": 48.09
+  },
+  {
+    "slice_dimension": "operational_slice",
+    "slice_name": "Weekend Commute Window",
+    "sample_count": 112,
+    "model": "TabularResNet",
+    "mae": 137.02,
+    "rmse": 204.48,
+    "mean_bias": 61.01
+  },
+  {
+    "slice_dimension": "operational_slice",
+    "slice_name": "Weekend Commute Window",
+    "sample_count": 112,
+    "model": "StackedLSTM",
+    "mae": 97.14,
+    "rmse": 138.25,
+    "mean_bias": -12.02
+  },
+  {
+    "slice_dimension": "operational_slice",
+    "slice_name": "Weekend Commute Window",
+    "sample_count": 112,
+    "model": "CNNLSTMAttention",
+    "mae": 129.69,
+    "rmse": 194.65,
+    "mean_bias": -40.36
+  },
+  {
+    "slice_dimension": "weather_slice",
+    "slice_name": "Dry / Clear",
+    "sample_count": 1369,
+    "model": "SeasonalNaive",
+    "mae": 231.23,
+    "rmse": 343.24,
+    "mean_bias": -35.97
+  },
+  {
+    "slice_dimension": "weather_slice",
+    "slice_name": "Dry / Clear",
+    "sample_count": 1369,
+    "model": "RidgeRegression",
+    "mae": 238.19,
+    "rmse": 363.68,
+    "mean_bias": -51.8
+  },
+  {
+    "slice_dimension": "weather_slice",
+    "slice_name": "Dry / Clear",
+    "sample_count": 1369,
+    "model": "HistGradientBoosting",
+    "mae": 117.92,
+    "rmse": 196.99,
+    "mean_bias": -12.11
+  },
+  {
+    "slice_dimension": "weather_slice",
+    "slice_name": "Dry / Clear",
+    "sample_count": 1369,
+    "model": "DeepMLP",
+    "mae": 126.73,
+    "rmse": 195.69,
+    "mean_bias": 16.36
+  },
+  {
+    "slice_dimension": "weather_slice",
+    "slice_name": "Dry / Clear",
+    "sample_count": 1369,
+    "model": "TabularResNet",
+    "mae": 127.96,
+    "rmse": 203.42,
+    "mean_bias": 62.75
+  },
+  {
+    "slice_dimension": "weather_slice",
+    "slice_name": "Dry / Clear",
+    "sample_count": 1369,
+    "model": "StackedLSTM",
+    "mae": 106.49,
+    "rmse": 182.57,
+    "mean_bias": -3.15
+  },
+  {
+    "slice_dimension": "weather_slice",
+    "slice_name": "Dry / Clear",
+    "sample_count": 1369,
+    "model": "CNNLSTMAttention",
+    "mae": 110.44,
+    "rmse": 187.14,
+    "mean_bias": -22.08
+  },
+  {
+    "slice_dimension": "weather_slice",
+    "slice_name": "Raining (>0 mm)",
+    "sample_count": 97,
+    "model": "SeasonalNaive",
+    "mae": 864.27,
+    "rmse": 1067.16,
+    "mean_bias": 862.89
+  },
+  {
+    "slice_dimension": "weather_slice",
+    "slice_name": "Raining (>0 mm)",
+    "sample_count": 97,
+    "model": "RidgeRegression",
+    "mae": 147.54,
+    "rmse": 278.32,
+    "mean_bias": -90.83
+  },
+  {
+    "slice_dimension": "weather_slice",
+    "slice_name": "Raining (>0 mm)",
+    "sample_count": 97,
+    "model": "HistGradientBoosting",
+    "mae": 150.28,
+    "rmse": 250.59,
+    "mean_bias": -29.94
+  },
+  {
+    "slice_dimension": "weather_slice",
+    "slice_name": "Raining (>0 mm)",
+    "sample_count": 97,
+    "model": "DeepMLP",
+    "mae": 137.15,
+    "rmse": 252.1,
+    "mean_bias": -69.84
+  },
+  {
+    "slice_dimension": "weather_slice",
+    "slice_name": "Raining (>0 mm)",
+    "sample_count": 97,
+    "model": "TabularResNet",
+    "mae": 173.93,
+    "rmse": 268.49,
+    "mean_bias": -0.93
+  },
+  {
+    "slice_dimension": "weather_slice",
+    "slice_name": "Raining (>0 mm)",
+    "sample_count": 97,
+    "model": "StackedLSTM",
+    "mae": 216.24,
+    "rmse": 285.14,
+    "mean_bias": 132.0
+  },
+  {
+    "slice_dimension": "weather_slice",
+    "slice_name": "Raining (>0 mm)",
+    "sample_count": 97,
+    "model": "CNNLSTMAttention",
+    "mae": 169.59,
+    "rmse": 237.82,
+    "mean_bias": 62.13
+  },
+  {
+    "slice_dimension": "weather_slice",
+    "slice_name": "Snowing (>0 cm)",
+    "sample_count": 94,
+    "model": "SeasonalNaive",
+    "mae": 115.85,
+    "rmse": 145.3,
+    "mean_bias": 115.85
+  },
+  {
+    "slice_dimension": "weather_slice",
+    "slice_name": "Snowing (>0 cm)",
+    "sample_count": 94,
+    "model": "RidgeRegression",
+    "mae": 88.5,
+    "rmse": 124.31,
+    "mean_bias": 60.87
+  },
+  {
+    "slice_dimension": "weather_slice",
+    "slice_name": "Snowing (>0 cm)",
+    "sample_count": 94,
+    "model": "HistGradientBoosting",
+    "mae": 39.62,
+    "rmse": 71.36,
+    "mean_bias": 13.22
+  },
+  {
+    "slice_dimension": "weather_slice",
+    "slice_name": "Snowing (>0 cm)",
+    "sample_count": 94,
+    "model": "DeepMLP",
+    "mae": 41.61,
+    "rmse": 63.84,
+    "mean_bias": 9.1
+  },
+  {
+    "slice_dimension": "weather_slice",
+    "slice_name": "Snowing (>0 cm)",
+    "sample_count": 94,
+    "model": "TabularResNet",
+    "mae": 35.84,
+    "rmse": 52.73,
+    "mean_bias": 22.83
+  },
+  {
+    "slice_dimension": "weather_slice",
+    "slice_name": "Snowing (>0 cm)",
+    "sample_count": 94,
+    "model": "StackedLSTM",
+    "mae": 23.21,
+    "rmse": 38.27,
+    "mean_bias": 2.9
+  },
+  {
+    "slice_dimension": "weather_slice",
+    "slice_name": "Snowing (>0 cm)",
+    "sample_count": 94,
+    "model": "CNNLSTMAttention",
+    "mae": 34.85,
+    "rmse": 55.8,
+    "mean_bias": 8.61
+  }
+]

@@ -1,0 +1,25 @@
+# Virtual environments & Python caches
+.venv/
+venv/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Written report, presentation slides, & university coursework brief (kept local only)
+docs/
+*.pdf
+*.zip
+outputs/metrics/report_word_count_audit.json
+
+# Root-level duplicate dataset (canonical copy is inputs/SeoulBikeData.csv)
+/SeoulBikeData.csv
+
+# Editor & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,4 @@
+split,row_count,pct_total,functioning_yes,functioning_no,target_mean,target_median,target_std,winter_rows,spring_rows,summer_rows,autumn_rows
+train,6048,69.04,5801,247,706.39,486.0,656.52,1512,1512,1512,1512
+val,1152,13.15,1152,0,699.93,497.5,624.58,288,288,288,288
+test,1560,17.81,1512,48,701.13,571.0,614.42,360,408,408,384

@@ -1,0 +1,10 @@
+feature,display_name,raw_vif,corr_with_target
+dew_point_c,Dew Point Temperature (°C),115.691,0.3798
+temperature_c,Temperature (°C),87.113,0.5386
+humidity_pct,Humidity (%),20.362,-0.1998
+solar_radiation_mj,Solar Radiation (MJ/m²),2.021,0.2618
+visibility_10m,Visibility (10m),1.567,0.1993
+wind_speed_ms,Wind Speed (m/s),1.276,0.1211
+hour,Hour of Day (0-23),1.184,0.4103
+snowfall_cm,Snowfall (cm),1.095,-0.1418
+rainfall_mm,Rainfall (mm),1.084,-0.1231

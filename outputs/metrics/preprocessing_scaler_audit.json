@@ -1,0 +1,33 @@
+{
+  "fitted_on_split": "train",
+  "train_row_count": 6048,
+  "continuous_features": [
+    "temperature_c",
+    "humidity_pct",
+    "wind_speed_ms",
+    "visibility_10m",
+    "solar_radiation_mj",
+    "log_rainfall",
+    "log_snowfall"
+  ],
+  "scaler_mean": [
+    12.817013888888889,
+    58.20652744516228,
+    1.7190641534391538,
+    1475.8559854497355,
+    0.5743187830687831,
+    0.051268547254814854,
+    0.028008690132014877
+  ],
+  "scaler_scale": [
+    11.873041465271251,
+    20.009279744710987,
+    1.0442437884898716,
+    585.1332790850971,
+    0.8739062696986588,
+    0.26379892146407585,
+    0.1678230377827678
+  ],
+  "total_model_features": 33,
+  "sequence_length": 24
+}

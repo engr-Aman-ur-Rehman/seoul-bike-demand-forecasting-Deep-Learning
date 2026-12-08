@@ -1,0 +1,8 @@
+model,display_name,val_rmse,val_mae,val_r2,test_rmse,rmse_ci_low,rmse_ci_high,test_mae,mae_ci_low,mae_ci_high,test_medae,test_r2,r2_ci_low,r2_ci_high,active_test_rmse,active_smape_pct,conformal_q90_halfwidth,conformal_test_coverage_pct,bootstrap_pvalue_vs_best_dl
+StackedLSTM,StackedLSTM 24h (PyTorch),181.01,105.47,0.9159,185.46,167.71,204.43,108.3,101.11,115.81,64.1,0.9088,0.8888,0.9264,188.38,21.83,246.87,90.67,1.0
+CNNLSTMAttention,CNN-LSTM-Attention 24h (PyTorch),179.14,108.88,0.9177,185.58,169.54,203.26,109.57,102.67,117.22,59.45,0.9087,0.8908,0.9236,188.5,21.84,271.81,90.41,0.494
+DeepMLP,DeepMLP (PyTorch),212.63,130.69,0.884,194.43,179.28,210.81,122.25,114.75,129.83,71.49,0.8998,0.8823,0.9151,197.5,24.06,324.18,91.34,0.115
+HistGradientBoosting,HistGradientBoosting,187.87,117.17,0.9094,195.62,179.38,212.7,115.22,107.3,123.34,59.24,0.8986,0.8795,0.9152,198.7,22.77,282.43,89.88,0.091
+TabularResNet,TabularResNet (PyTorch),246.51,142.76,0.8441,202.4,182.84,224.35,125.27,117.45,132.44,75.67,0.8914,0.866,0.9128,205.58,24.92,377.28,94.11,0.008
+RidgeRegression,Ridge Regression (L2),326.19,207.87,0.727,349.02,328.47,369.77,223.53,210.43,237.26,121.36,0.6771,0.6413,0.711,354.52,35.76,547.12,88.29,0.0
+SeasonalNaive,Seasonal-Hourly Naive,359.33,235.7,0.6687,418.9,390.32,449.62,263.64,248.59,280.55,149.91,0.5349,0.4613,0.5969,425.49,40.58,613.64,88.29,0.0

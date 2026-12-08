@@ -1,0 +1,56 @@
+[
+  {
+    "feature": "dew_point_c",
+    "display_name": "Dew Point Temperature (\u00b0C)",
+    "raw_vif": 115.691,
+    "corr_with_target": 0.3798
+  },
+  {
+    "feature": "temperature_c",
+    "display_name": "Temperature (\u00b0C)",
+    "raw_vif": 87.113,
+    "corr_with_target": 0.5386
+  },
+  {
+    "feature": "humidity_pct",
+    "display_name": "Humidity (%)",
+    "raw_vif": 20.362,
+    "corr_with_target": -0.1998
+  },
+  {
+    "feature": "solar_radiation_mj",
+    "display_name": "Solar Radiation (MJ/m\u00b2)",
+    "raw_vif": 2.021,
+    "corr_with_target": 0.2618
+  },
+  {
+    "feature": "visibility_10m",
+    "display_name": "Visibility (10m)",
+    "raw_vif": 1.567,
+    "corr_with_target": 0.1993
+  },
+  {
+    "feature": "wind_speed_ms",
+    "display_name": "Wind Speed (m/s)",
+    "raw_vif": 1.276,
+    "corr_with_target": 0.1211
+  },
+  {
+    "feature": "hour",
+    "display_name": "Hour of Day (0-23)",
+    "raw_vif": 1.184,
+    "corr_with_target": 0.4103
+  },
+  {
+    "feature": "snowfall_cm",
+    "display_name": "Snowfall (cm)",
+    "raw_vif": 1.095,
+    "corr_with_target": -0.1418
+  },
+  {
+    "feature": "rainfall_mm",
+    "display_name": "Rainfall (mm)",
+    "raw_vif": 1.084,
+    "corr_with_target": -0.1231
+  }
+]

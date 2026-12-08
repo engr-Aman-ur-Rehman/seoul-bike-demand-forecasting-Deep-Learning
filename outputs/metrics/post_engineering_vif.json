@@ -1,0 +1,30 @@
+[
+  {
+    "feature": "humidity_pct",
+    "post_engineering_vif": 2.532
+  },
+  {
+    "feature": "solar_radiation_mj",
+    "post_engineering_vif": 1.927
+  },
+  {
+    "feature": "temperature_c",
+    "post_engineering_vif": 1.562
+  },
+  {
+    "feature": "visibility_10m",
+    "post_engineering_vif": 1.559
+  },
+  {
+    "feature": "wind_speed_ms",
+    "post_engineering_vif": 1.208
+  },
+  {
+    "feature": "log_rainfall",
+    "post_engineering_vif": 1.153
+  },
+  {
+    "feature": "log_snowfall",
+    "post_engineering_vif": 1.079
+  }
+]

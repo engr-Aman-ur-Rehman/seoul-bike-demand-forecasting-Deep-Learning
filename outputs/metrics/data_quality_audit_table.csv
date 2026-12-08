@@ -1,0 +1,7 @@
+check_category,affected_rows,pct_of_dataset,finding_and_action
+Missing / Null Cells,0,0.0,Zero explicit NaNs across all 14 attributes; no listwise deletion needed.
+Temporal Continuity & Duplicates,0,0.0,"Exact 8,760 continuous hourly observations (365 days x 24h), 0 duplicate timestamps."
+Non-Functioning Closures (Structural Zeros),295,3.37,100% of Functioning Day='No' rows have 0 rentals; 0% of 'Yes' rows have 0 rentals. Handled via deterministic operational gate.
+Zero Relative Humidity Sensor Glitch,17,0.19,Humidity=0% in May 2018 despite valid Temp & Dew Point; reconstructed via Magnus-Tetens equation (mean ~55% RH).
+Visibility Ceiling Truncation (2000 x 10m),2245,25.63,Optical sensor caps clear-air visibility at 20 km; captured via binary ceiling indicator.
+Severe Collinearity (Temp vs. Dew Point),8760,100.0,Pearson r=0.9128 (VIF>10); resolved by engineering Dew Point Depression (T - Td) and dropping raw Td.

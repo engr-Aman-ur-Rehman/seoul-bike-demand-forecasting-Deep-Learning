@@ -1,0 +1,92 @@
+slice_dimension,slice_name,sample_count,model,mae,rmse,mean_bias
+seasons,Winter,360,SeasonalNaive,85.3,117.01,30.92
+seasons,Winter,360,RidgeRegression,77.13,105.05,15.92
+seasons,Winter,360,HistGradientBoosting,46.34,65.56,31.61
+seasons,Winter,360,DeepMLP,53.59,75.8,27.38
+seasons,Winter,360,TabularResNet,59.35,83.85,41.07
+seasons,Winter,360,StackedLSTM,41.29,62.7,14.74
+seasons,Winter,360,CNNLSTMAttention,41.89,62.01,23.6
+seasons,Spring,408,SeasonalNaive,342.65,464.45,-299.2
+seasons,Spring,408,RidgeRegression,307.41,419.32,-284.25
+seasons,Spring,408,HistGradientBoosting,155.22,224.75,-82.82
+seasons,Spring,408,DeepMLP,132.45,192.91,-51.14
+seasons,Spring,408,TabularResNet,105.28,169.58,-20.64
+seasons,Spring,408,StackedLSTM,112.51,167.95,-59.54
+seasons,Spring,408,CNNLSTMAttention,119.52,177.88,-67.63
+seasons,Summer,408,SeasonalNaive,353.54,567.29,267.11
+seasons,Summer,408,RidgeRegression,310.91,455.57,55.14
+seasons,Summer,408,HistGradientBoosting,149.74,246.51,17.12
+seasons,Summer,408,DeepMLP,167.25,240.78,30.21
+seasons,Summer,408,TabularResNet,180.18,257.61,91.3
+seasons,Summer,408,StackedLSTM,157.79,240.33,41.26
+seasons,Summer,408,CNNLSTMAttention,164.11,247.25,-6.21
+seasons,Autumn,384,SeasonalNaive,251.35,359.02,123.21
+seasons,Autumn,384,RidgeRegression,178.82,277.83,35.81
+seasons,Autumn,384,HistGradientBoosting,100.6,182.18,-7.33
+seasons,Autumn,384,DeepMLP,127.97,216.93,39.47
+seasons,Autumn,384,TabularResNet,149.97,242.41,115.51
+seasons,Autumn,384,StackedLSTM,114.06,211.43,28.42
+seasons,Autumn,384,CNNLSTMAttention,104.49,194.24,-4.59
+operational_slice,Evening Rush (17-20h),188,SeasonalNaive,515.89,731.2,147.78
+operational_slice,Evening Rush (17-20h),188,RidgeRegression,383.74,527.86,-90.42
+operational_slice,Evening Rush (17-20h),188,HistGradientBoosting,180.95,266.66,-29.02
+operational_slice,Evening Rush (17-20h),188,DeepMLP,211.09,298.37,11.09
+operational_slice,Evening Rush (17-20h),188,TabularResNet,202.16,291.97,101.66
+operational_slice,Evening Rush (17-20h),188,StackedLSTM,210.94,311.94,17.75
+operational_slice,Evening Rush (17-20h),188,CNNLSTMAttention,198.64,282.48,-46.97
+operational_slice,Midday / Afternoon (10-16h),441,SeasonalNaive,273.26,362.67,14.58
+operational_slice,Midday / Afternoon (10-16h),441,RidgeRegression,235.3,339.62,-39.59
+operational_slice,Midday / Afternoon (10-16h),441,HistGradientBoosting,102.93,162.04,17.02
+operational_slice,Midday / Afternoon (10-16h),441,DeepMLP,117.22,179.01,17.64
+operational_slice,Midday / Afternoon (10-16h),441,TabularResNet,121.03,176.81,73.22
+operational_slice,Midday / Afternoon (10-16h),441,StackedLSTM,114.8,187.49,11.31
+operational_slice,Midday / Afternoon (10-16h),441,CNNLSTMAttention,113.25,191.77,1.79
+operational_slice,Morning Rush (07-09h),141,SeasonalNaive,284.34,433.35,28.24
+operational_slice,Morning Rush (07-09h),141,RidgeRegression,365.15,498.93,-0.94
+operational_slice,Morning Rush (07-09h),141,HistGradientBoosting,210.46,328.56,-67.63
+operational_slice,Morning Rush (07-09h),141,DeepMLP,182.76,272.27,28.02
+operational_slice,Morning Rush (07-09h),141,TabularResNet,194.61,307.18,62.44
+operational_slice,Morning Rush (07-09h),141,StackedLSTM,151.65,250.41,20.63
+operational_slice,Morning Rush (07-09h),141,CNNLSTMAttention,157.36,265.44,9.85
+operational_slice,Night / Early Morning,630,SeasonalNaive,176.6,302.85,17.23
+operational_slice,Night / Early Morning,630,RidgeRegression,147.65,239.75,-59.14
+operational_slice,Night / Early Morning,630,HistGradientBoosting,86.95,146.86,-21.76
+operational_slice,Night / Early Morning,630,DeepMLP,89.21,139.82,-4.33
+operational_slice,Night / Early Morning,630,TabularResNet,97.24,159.88,33.22
+operational_slice,Night / Early Morning,630,StackedLSTM,73.65,118.71,-1.79
+operational_slice,Night / Early Morning,630,CNNLSTMAttention,74.48,114.97,-19.39
+operational_slice,System Closure,48,SeasonalNaive,0.0,0.0,0.0
+operational_slice,System Closure,48,RidgeRegression,0.0,0.0,0.0
+operational_slice,System Closure,48,HistGradientBoosting,0.0,0.0,0.0
+operational_slice,System Closure,48,DeepMLP,0.0,0.0,0.0
+operational_slice,System Closure,48,TabularResNet,0.0,0.0,0.0
+operational_slice,System Closure,48,StackedLSTM,0.0,0.0,0.0
+operational_slice,System Closure,48,CNNLSTMAttention,0.0,0.0,0.0
+operational_slice,Weekend Commute Window,112,SeasonalNaive,378.83,525.76,-33.02
+operational_slice,Weekend Commute Window,112,RidgeRegression,252.59,371.64,-19.15
+operational_slice,Weekend Commute Window,112,HistGradientBoosting,141.72,230.28,26.39
+operational_slice,Weekend Commute Window,112,DeepMLP,154.99,218.32,48.09
+operational_slice,Weekend Commute Window,112,TabularResNet,137.02,204.48,61.01
+operational_slice,Weekend Commute Window,112,StackedLSTM,97.14,138.25,-12.02
+operational_slice,Weekend Commute Window,112,CNNLSTMAttention,129.69,194.65,-40.36
+weather_slice,Dry / Clear,1369,SeasonalNaive,231.23,343.24,-35.97
+weather_slice,Dry / Clear,1369,RidgeRegression,238.19,363.68,-51.8
+weather_slice,Dry / Clear,1369,HistGradientBoosting,117.92,196.99,-12.11
+weather_slice,Dry / Clear,1369,DeepMLP,126.73,195.69,16.36
+weather_slice,Dry / Clear,1369,TabularResNet,127.96,203.42,62.75
+weather_slice,Dry / Clear,1369,StackedLSTM,106.49,182.57,-3.15
+weather_slice,Dry / Clear,1369,CNNLSTMAttention,110.44,187.14,-22.08
+weather_slice,Raining (>0 mm),97,SeasonalNaive,864.27,1067.16,862.89
+weather_slice,Raining (>0 mm),97,RidgeRegression,147.54,278.32,-90.83
+weather_slice,Raining (>0 mm),97,HistGradientBoosting,150.28,250.59,-29.94
+weather_slice,Raining (>0 mm),97,DeepMLP,137.15,252.1,-69.84
+weather_slice,Raining (>0 mm),97,TabularResNet,173.93,268.49,-0.93
+weather_slice,Raining (>0 mm),97,StackedLSTM,216.24,285.14,132.0
+weather_slice,Raining (>0 mm),97,CNNLSTMAttention,169.59,237.82,62.13
+weather_slice,Snowing (>0 cm),94,SeasonalNaive,115.85,145.3,115.85
+weather_slice,Snowing (>0 cm),94,RidgeRegression,88.5,124.31,60.87
+weather_slice,Snowing (>0 cm),94,HistGradientBoosting,39.62,71.36,13.22
+weather_slice,Snowing (>0 cm),94,DeepMLP,41.61,63.84,9.1
+weather_slice,Snowing (>0 cm),94,TabularResNet,35.84,52.73,22.83
+weather_slice,Snowing (>0 cm),94,StackedLSTM,23.21,38.27,2.9
+weather_slice,Snowing (>0 cm),94,CNNLSTMAttention,34.85,55.8,8.61

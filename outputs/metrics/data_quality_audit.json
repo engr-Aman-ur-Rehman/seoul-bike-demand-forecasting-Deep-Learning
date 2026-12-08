@@ -1,0 +1,39 @@
+{
+  "total_rows": 8760,
+  "total_columns": 18,
+  "date_start": "2017-12-01 00:00:00",
+  "date_end": "2018-11-30 23:00:00",
+  "unique_dates": 365,
+  "missing_cells_total": 0,
+  "duplicate_timestamps": 0,
+  "missing_hourly_timestamps": 0,
+  "encoding_detected": "cp1252",
+  "structural_zeros_non_functioning": {
+    "row_count": 295,
+    "distinct_dates": 13,
+    "max_bikes_when_closed": 0,
+    "zero_bikes_when_functioning": 0,
+    "seasonal_breakdown": {
+      "Autumn": 247,
+      "Spring": 48
+    }
+  },
+  "humidity_zero_sensor_anomalies": {
+    "row_count": 17,
+    "affected_dates": [
+      "19/05/2018",
+      "21/05/2018",
+      "22/05/2018",
+      "27/05/2018",
+      "28/05/2018"
+    ],
+    "magnus_reconstructed_min_rh": 33.05,
+    "magnus_reconstructed_max_rh": 71.69,
+    "magnus_reconstructed_mean_rh": 54.13
+  },
+  "visibility_sensor_ceiling_2000": {
+    "row_count": 2245,
+    "percentage": 25.63
+  },
+  "temp_dewpoint_pearson_r": 0.9128
+}

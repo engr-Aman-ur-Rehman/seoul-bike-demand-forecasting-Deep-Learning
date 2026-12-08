@@ -1,0 +1,110 @@
+{
+  "project": "Seoul Bike Sharing Demand Forecasting (CSI_7_DEL)",
+  "seed": 42,
+  "champion_overall_dl": "StackedLSTM",
+  "champion_tabular_dl": "DeepMLP",
+  "champion_sequence_dl": "StackedLSTM",
+  "conformal_q90_intervals": {
+    "SeasonalNaive": 613.64,
+    "RidgeRegression": 547.12,
+    "HistGradientBoosting": 282.43,
+    "DeepMLP": 324.18,
+    "TabularResNet": 377.28,
+    "StackedLSTM": 246.87,
+    "CNNLSTMAttention": 271.81
+  },
+  "models": {
+    "StackedLSTM": {
+      "display_name": "StackedLSTM 24h (PyTorch)",
+      "test_rmse": 185.46,
+      "test_mae": 108.3,
+      "test_r2": 0.9088,
+      "rmse_ci_95": [
+        167.71,
+        204.43
+      ],
+      "conformal_q90": 246.87,
+      "conformal_coverage_pct": 90.67
+    },
+    "CNNLSTMAttention": {
+      "display_name": "CNN-LSTM-Attention 24h (PyTorch)",
+      "test_rmse": 185.58,
+      "test_mae": 109.57,
+      "test_r2": 0.9087,
+      "rmse_ci_95": [
+        169.54,
+        203.26
+      ],
+      "conformal_q90": 271.81,
+      "conformal_coverage_pct": 90.41
+    },
+    "DeepMLP": {
+      "display_name": "DeepMLP (PyTorch)",
+      "test_rmse": 194.43,
+      "test_mae": 122.25,
+      "test_r2": 0.8998,
+      "rmse_ci_95": [
+        179.28,
+        210.81
+      ],
+      "conformal_q90": 324.18,
+      "conformal_coverage_pct": 91.34
+    },
+    "HistGradientBoosting": {
+      "display_name": "HistGradientBoosting",
+      "test_rmse": 195.62,
+      "test_mae": 115.22,
+      "test_r2": 0.8986,
+      "rmse_ci_95": [
+        179.38,
+        212.7
+      ],
+      "conformal_q90": 282.43,
+      "conformal_coverage_pct": 89.88
+    },
+    "TabularResNet": {
+      "display_name": "TabularResNet (PyTorch)",
+      "test_rmse": 202.4,
+      "test_mae": 125.27,
+      "test_r2": 0.8914,
+      "rmse_ci_95": [
+        182.84,
+        224.35
+      ],
+      "conformal_q90": 377.28,
+      "conformal_coverage_pct": 94.11
+    },
+    "RidgeRegression": {
+      "display_name": "Ridge Regression (L2)",
+      "test_rmse": 349.02,
+      "test_mae": 223.53,
+      "test_r2": 0.6771,
+      "rmse_ci_95": [
+        328.47,
+        369.77
+      ],
+      "conformal_q90": 547.12,
+      "conformal_coverage_pct": 88.29
+    },
+    "SeasonalNaive": {
+      "display_name": "Seasonal-Hourly Naive",
+      "test_rmse": 418.9,
+      "test_mae": 263.64,
+      "test_r2": 0.5349,
+      "rmse_ci_95": [
+        390.32,
+        449.62
+      ],
+      "conformal_q90": 613.64,
+      "conformal_coverage_pct": 88.29
+    }
+  },
+  "checkpoints": {
+    "DeepMLP": "deep_mlp.pt",
+    "TabularResNet": "tabular_resnet.pt",
+    "StackedLSTM": "stacked_lstm.pt",
+    "CNNLSTMAttention": "cnn_lstm_attention.pt",
+    "preprocessor": "preprocessor.joblib",
+    "baselines": "baselines.joblib"
+  }
+}

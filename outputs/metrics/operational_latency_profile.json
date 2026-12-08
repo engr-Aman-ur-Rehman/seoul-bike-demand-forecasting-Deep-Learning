@@ -1,0 +1,72 @@
+[
+  {
+    "model": "SeasonalNaive",
+    "display_name": "Seasonal-Hourly Naive",
+    "family": "Classical Baseline",
+    "parameters": 0,
+    "checkpoint_size_kb": 792.71,
+    "training_time_sec": 0.0049,
+    "single_inference_ms": 2.2057,
+    "batch24_inference_ms": 4.0718
+  },
+  {
+    "model": "RidgeRegression",
+    "display_name": "Ridge Regression (L2)",
+    "family": "Classical Baseline",
+    "parameters": 34,
+    "checkpoint_size_kb": 792.71,
+    "training_time_sec": 0.0037,
+    "single_inference_ms": 0.0436,
+    "batch24_inference_ms": 0.0443
+  },
+  {
+    "model": "HistGradientBoosting",
+    "display_name": "HistGradientBoosting",
+    "family": "Classical Baseline",
+    "parameters": 0,
+    "checkpoint_size_kb": 792.71,
+    "training_time_sec": 1.8837,
+    "single_inference_ms": 3.3516,
+    "batch24_inference_ms": 3.0433
+  },
+  {
+    "model": "DeepMLP",
+    "display_name": "DeepMLP (PyTorch)",
+    "family": "PyTorch Tabular DL",
+    "parameters": 15169,
+    "checkpoint_size_kb": 68.68,
+    "training_time_sec": 12.494,
+    "single_inference_ms": 0.347,
+    "batch24_inference_ms": 0.3334
+  },
+  {
+    "model": "TabularResNet",
+    "display_name": "TabularResNet (PyTorch)",
+    "family": "PyTorch Tabular DL",
+    "parameters": 19265,
+    "checkpoint_size_kb": 82.27,
+    "training_time_sec": 20.578,
+    "single_inference_ms": 0.3438,
+    "batch24_inference_ms": 0.3784
+  },
+  {
+    "model": "StackedLSTM",
+    "display_name": "StackedLSTM 24h (PyTorch)",
+    "family": "PyTorch Sequence DL",
+    "parameters": 129697,
+    "checkpoint_size_kb": 512.03,
+    "training_time_sec": 82.884,
+    "single_inference_ms": 0.6651,
+    "batch24_inference_ms": 1.6462
+  },
+  {
+    "model": "CNNLSTMAttention",
+    "display_name": "CNN-LSTM-Attention 24h (PyTorch)",
+    "family": "PyTorch Sequence DL",
+    "parameters": 126353,
+    "checkpoint_size_kb": 508.17,
+    "training_time_sec": 141.006,
+    "single_inference_ms": 1.5846,
+    "batch24_inference_ms": 2.7918
+  }
+]

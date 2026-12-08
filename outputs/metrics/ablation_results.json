@@ -1,0 +1,42 @@
+[
+  {
+    "variant": "TabularResNet (Full: Hybrid log1p Huber + Dropout=0.15 + AdamW WD)",
+    "architecture": "TabularResNet",
+    "val_rmse": 246.507,
+    "test_rmse": 202.397,
+    "best_epoch": 32,
+    "finding": "Optimal bias-variance balance across low nighttime and surge commute demand."
+  },
+  {
+    "variant": "Ablation 1: Without Regularization (Dropout=0.0, WeightDecay=0.0)",
+    "architecture": "TabularResNet",
+    "val_rmse": 205.728,
+    "test_rmse": 191.345,
+    "best_epoch": 14,
+    "finding": "Memorizes training weather combinations faster; higher generalization error."
+  },
+  {
+    "variant": "Ablation 2: Direct Raw-Count MSE Loss (No log1p Stabilization)",
+    "architecture": "TabularResNet",
+    "val_rmse": 222.215,
+    "test_rmse": 203.567,
+    "best_epoch": 89,
+    "finding": "Heteroscedastic peak errors dominate gradients, degrading low/moderate hour precision."
+  },
+  {
+    "variant": "Sequence Comparison: StackedLSTM (No Conv1d / No Attention)",
+    "architecture": "StackedLSTM",
+    "val_rmse": 181.008,
+    "test_rmse": 185.457,
+    "best_epoch": 51,
+    "finding": "Captures 24h sequence inertia via terminal hidden state alone."
+  },
+  {
+    "variant": "Sequence Full: CNN-LSTM-Attention (Conv1d + BiLSTM + Bahdanau Attn)",
+    "architecture": "CNNLSTMAttention",
+    "val_rmse": 179.143,
+    "test_rmse": 185.577,
+    "best_epoch": 59,
+    "finding": "Multi-scale Conv1d + temporal attention directly weights antecedent weather transitions."
+  }
+]

@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seoul Ddareungi Bike Demand Forecaster | Deep Learning (CSI_7_DEL)</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div>
+        <span class="eyebrow">LSBU CSI_7_DEL &bull; Stage 6 CRISP-DM Production Deployment</span>
+        <h1>Seoul Public Bike (<em>Ddareungi</em>) Demand Forecaster</h1>
+        <p class="subtitle">PyTorch Deep Learning Decision-Support Console for Hourly Fleet Rebalancing &amp; 24-Hour Sequence Dispatch</p>
+      </div>
+      <div class="kpi-strip">
+        <div class="kpi-pill">
+          <span class="kpi-label">Champion Sequence DL</span>
+          <strong>{{ registry.champion_sequence_dl }}</strong>
+          <small>RMSE {{ registry.models[registry.champion_sequence_dl].test_rmse }} &bull; R&sup2; {{ registry.models[registry.champion_sequence_dl].test_r2 }}</small>
+        </div>
+        <div class="kpi-pill">
+          <span class="kpi-label">Champion Point DL</span>
+          <strong>{{ registry.champion_tabular_dl }}</strong>
+          <small>RMSE {{ registry.models[registry.champion_tabular_dl].test_rmse }} &bull; R&sup2; {{ registry.models[registry.champion_tabular_dl].test_r2 }}</small>
+        </div>
+        <div class="kpi-pill">
+          <span class="kpi-label">Deterministic Seed</span>
+          <strong>SEED = {{ registry.seed }}</strong>
+          <small>90% Conformal Calibrated</small>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-grid">
+    <!-- Left Column: Interactive Single-Hour Controls -->
+    <section class="card">
+      <div class="card-header">
+        <h2>1. Real-Time Hourly Weather &amp; Calendar Input</h2>
+        <p>Select an operational preset or customize KMA meteorological parameters:</p>
+      </div>
+
+      <div class="preset-bar">
+        {% for p in presets %}
+        <button type="button" class="preset-btn {% if loop.first %}active{% endif %}"
+                data-payload='{{ p.payload | tojson }}'>
+          {{ p.label }}
+        </button>
+        {% endfor %}
+      </div>
+
+      <form id="predict-form" class="form-grid">
+        <label>
+          <span>Date</span>
+          <input type="date" id="date" name="date" value="{{ initial_payload.date }}" required />
+        </label>
+        <label>
+          <span>Hour of Day (0&ndash;23)</span>
+          <input type="number" id="hour" name="hour" min="0" max="23" step="1" value="{{ initial_payload.hour }}" required />
+        </label>
+        <label>
+          <span>Season</span>
+          <select id="seasons" name="seasons">
+            {% for s in ['Winter', 'Spring', 'Summer', 'Autumn'] %}
+            <option value="{{ s }}" {% if initial_payload.seasons == s %}selected{% endif %}>{{ s }}</option>
+            {% endfor %}
+          </select>
+        </label>
+        <label>
+          <span>Primary Inference Model</span>
+          <select id="model_name" name="model_name">
+            <option value="DeepMLP" {% if registry.champion_tabular_dl == 'DeepMLP' %}selected{% endif %}>DeepMLP (Champion Tabular PyTorch)</option>
+            <option value="TabularResNet" {% if registry.champion_tabular_dl == 'TabularResNet' %}selected{% endif %}>TabularResNet (PyTorch Skip-Block)</option>
+            <option value="HistGradientBoosting">HistGradientBoosting (Tree Benchmark)</option>
+            <option value="RidgeRegression">Ridge Regression (Linear Baseline)</option>
+          </select>
+        </label>
+
+        <label>
+          <span>Temperature (&deg;C)</span>
+          <input type="number" id="temperature_c" name="temperature_c" min="-35" max="45" step="0.1" value="{{ initial_payload.temperature_c }}" required />
+        </label>
+        <label>
+          <span>Relative Humidity (%)</span>
+          <input type="number" id="humidity_pct" name="humidity_pct" min="0" max="100" step="1" value="{{ initial_payload.humidity_pct }}" required />
+        </label>
+        <label>
+          <span>Dew Point (&deg;C)</span>
+          <input type="number" id="dew_point_c" name="dew_point_c" min="-45" max="40" step="0.1" value="{{ initial_payload.dew_point_c }}" required />
+        </label>
+        <label>
+          <span>Wind Speed (m/s)</span>
+          <input type="number" id="wind_speed_ms" name="wind_speed_ms" min="0" max="25" step="0.1" value="{{ initial_payload.wind_speed_ms }}" required />
+        </label>
+
+        <label>
+          <span>Solar Radiation (MJ/m&sup2;)</span>
+          <input type="number" id="solar_radiation_mj" name="solar_radiation_mj" min="0" max="5" step="0.01" value="{{ initial_payload.solar_radiation_mj }}" required />
+        </label>
+        <label>
+          <span>Visibility (10m units, max 2000)</span>
+          <input type="number" id="visibility_10m" name="visibility_10m" min="10" max="2000" step="10" value="{{ initial_payload.visibility_10m }}" required />
+        </label>
+        <label>
+          <span>Rainfall (mm)</span>
+          <input type="number" id="rainfall_mm" name="rainfall_mm" min="0" max="100" step="0.1" value="{{ initial_payload.rainfall_mm }}" required />
+        </label>
+        <label>
+          <span>Snowfall (cm)</span>
+          <input type="number" id="snowfall_cm" name="snowfall_cm" min="0" max="50" step="0.1" value="{{ initial_payload.snowfall_cm }}" required />
+        </label>
+
+        <label>
+          <span>Public Holiday</span>
+          <select id="holiday" name="holiday">
+            <option value="No Holiday" {% if initial_payload.holiday == 'No Holiday' %}selected{% endif %}>No Holiday</option>
+            <option value="Holiday" {% if initial_payload.holiday == 'Holiday' %}selected{% endif %}>Holiday</option>
+          </select>
+        </label>
+        <label>
+          <span>System Functioning Day</span>
+          <select id="functioning_day" name="functioning_day">
+            <option value="Yes" {% if initial_payload.functioning_day == 'Yes' %}selected{% endif %}>Yes (Active Service)</option>
+            <option value="No" {% if initial_payload.functioning_day == 'No' %}selected{% endif %}>No (Maintenance Closure)</option>
+          </select>
+        </label>
+
+        <div class="form-actions">
+          <button type="submit" class="primary-btn">Run PyTorch Demand Forecast</button>
+        </div>
+      </form>
+      <div id="error-banner" class="error-banner hidden"></div>
+    </section>
+
+    <!-- Right Column: Live Prediction Result & Multi-Model Consensus -->
+    <section class="card result-card">
+      <div class="card-header">
+        <h2>2. Forecasted Demand &amp; Fleet Dispatch Decision</h2>
+        <p>Calibrated operational output with 90% conformal uncertainty bounds:</p>
+      </div>
+
+      <div class="hero-prediction">
+        <div>
+          <span class="hero-caption">Predicted Hourly Bike Demand (<span id="res-model">{{ initial_result.selected_model }}</span>)</span>
+          <div class="hero-number">
+            <span id="res-bikes">{{ initial_result.predicted_bikes }}</span>
+            <small>bikes / hour</small>
+          </div>
+          <div class="hero-interval">
+            90% Conformal Interval:
+            <strong id="res-interval">[{{ initial_result.interval_90[0] }}, {{ initial_result.interval_90[1] }}]</strong> bikes/h
+            &bull; Latency: <strong id="res-latency">{{ initial_result.latency_ms }} ms</strong>
+          </div>
+        </div>
+        <div id="res-badge" class="tier-badge {{ initial_result.rebalancing.badge_class }}">
+          {{ initial_result.rebalancing.tier_label }}
+        </div>
+      </div>
+
+      <div class="dispatch-box">
+        <strong>Recommended Operational Action:</strong>
+        <p id="res-action">{{ initial_result.rebalancing.action }}</p>
+        <p id="res-sensor-note" class="sensor-note hidden">
+          Physics Alert: Input Humidity=0% was automatically repaired via the Magnus-Tetens equation.
+        </p>
+      </div>
+
+      <h3>Cross-Architecture Consensus Comparison</h3>
+      <div class="consensus-bars" id="consensus-container">
+        {% for m_key, m_val in initial_result.model_consensus.items() %}
+        <div class="consensus-row">
+          <span class="c-name">{{ m_key }}</span>
+          <div class="c-track">
+            <div class="c-fill" style="width: {{ [100, (m_val / 30.0)] | min }}%"></div>
+          </div>
+          <strong class="c-val">{{ m_val | round(0) | int }}</strong>
+        </div>
+        {% endfor %}
+      </div>
+    </section>
+
+    <!-- Full-Width Bottom Section: 24-Hour Causal Sequence Model (CNN-LSTM-Attention) -->
+    <section class="card full-span">
+      <div class="card-header split-header">
+        <div>
+          <h2>3. 24-Hour Sequence Forecasting (<code>CNNLSTMAttention</code> Batch Engine)</h2>
+          <p>Evaluate a multi-hour chronological window using the hybrid 1D-CNN + BiLSTM + Bahdanau Attention checkpoint:</p>
+        </div>
+        <div class="batch-controls">
+          <button type="button" id="btn-sample-72h" class="secondary-btn">Evaluate Held-Out 72h Test Window</button>
+          <label class="upload-label">
+            Upload Custom CSV
+            <input type="file" id="csv-file-input" accept=".csv" hidden />
+          </label>
+        </div>
+      </div>
+
+      <div id="batch-summary" class="batch-summary hidden"></div>
+      <div class="table-wrap">
+        <table id="batch-table" class="data-table hidden">
+          <thead>
+            <tr>
+              <th>Timestamp</th>
+              <th>Temp (&deg;C)</th>
+              <th>Rain (mm)</th>
+              <th>Actual Bikes</th>
+              <th>CNN-LSTM-Attn (24h)</th>
+              <th>90% Interval</th>
+              <th>TabularResNet</th>
+              <th>Dispatch Tier</th>
+            </tr>
+          </thead>
+          <tbody id="batch-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const form = document.getElementById("predict-form");
+    const errBanner = document.getElementById("error-banner");
+
+    function updateResultUI(data) {
+      errBanner.classList.add("hidden");
+      document.getElementById("res-model").textContent = data.selected_model;
+      document.getElementById("res-bikes").textContent = data.predicted_bikes.toLocaleString();
+      document.getElementById("res-interval").textContent =
+        `[${data.interval_90[0].toLocaleString()}, ${data.interval_90[1].toLocaleString()}]`;
+      document.getElementById("res-latency").textContent = `${data.latency_ms} ms`;
+
+      const badge = document.getElementById("res-badge");
+      badge.className = `tier-badge ${data.rebalancing.badge_class}`;
+      badge.textContent = data.rebalancing.tier_label;
+      document.getElementById("res-action").textContent = data.rebalancing.action;
+
+      const sensorNote = document.getElementById("res-sensor-note");
+      if (data.humidity_sensor_repaired) {
+        sensorNote.textContent = `Physics Repair Active: Input 0% humidity reconstructed to ${data.effective_humidity_pct}% via Magnus-Tetens.`;
+        sensorNote.classList.remove("hidden");
+      } else {
+        sensorNote.classList.add("hidden");
+      }
+
+      const container = document.getElementById("consensus-container");
+      container.innerHTML = "";
+      Object.entries(data.model_consensus).forEach(([name, val]) => {
+        const pct = Math.min(100, Math.max(1, (val / 3000) * 100));
+        const row = document.createElement("div");
+        row.className = "consensus-row";
+        row.innerHTML = `
+          <span class="c-name">${name}</span>
+          <div class="c-track"><div class="c-fill" style="width:${pct.toFixed(1)}%"></div></div>
+          <strong class="c-val">${Math.round(val).toLocaleString()}</strong>
+        `;
+        container.appendChild(row);
+      });
+    }
+
+    async function submitForecast() {
+      const fd = new FormData(form);
+      const payload = Object.fromEntries(fd.entries());
+      try {
+        const res = await fetch("/api/predict", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload),
+        });
+        const data = await res.json();
+        if (!res.ok) {
+          errBanner.textContent = data.error || "Prediction error.";
+          errBanner.classList.remove("hidden");
+          return;
+        }
+        updateResultUI(data);
+      } catch (err) {
+        errBanner.textContent = `Network error: ${err}`;
+        errBanner.classList.remove("hidden");
+      }
+    }
+
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      submitForecast();
+    });
+
+    document.querySelectorAll(".preset-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".preset-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        const p = JSON.parse(btn.dataset.payload);
+        Object.entries(p).forEach(([k, v]) => {
+          const el = document.getElementById(k);
+          if (el) el.value = v;
+        });
+        submitForecast();
+      });
+    });
+
+    function renderBatchResponse(data) {
+      const sumDiv = document.getElementById("batch-summary");
+      const s = data.summary;
+      const gtPart = s.has_ground_truth
+        ? ` &bull; <strong>CNN-LSTM-Attn RMSE: ${s.seq_rmse} bikes/h</strong> (TabularResNet RMSE: ${s.tab_rmse} bikes/h)`
+        : "";
+      sumDiv.innerHTML = `Evaluated <strong>${s.row_count}</strong> chronological hours in <strong>${s.latency_ms} ms</strong> &bull; Mean Forecast: <strong>${s.mean_predicted_seq}</strong> bikes/h &bull; Peak: <strong>${s.peak_predicted_seq}</strong> bikes/h${gtPart}`;
+      sumDiv.classList.remove("hidden");
+
+      const tbody = document.getElementById("batch-tbody");
+      tbody.innerHTML = "";
+      data.records.slice(0, 36).forEach((r) => {
+        const tr = document.createElement("tr");
+        tr.innerHTML = `
+          <td>${r.timestamp}</td>
+          <td>${r.temperature_c}</td>
+          <td>${r.rainfall_mm}</td>
+          <td>${r.actual_bikes !== undefined ? r.actual_bikes : "&mdash;"}</td>
+          <td><strong>${r.pred_cnn_lstm_attn}</strong></td>
+          <td>[${r.low_90}, ${r.high_90}]</td>
+          <td>${r.pred_tabular_resnet}</td>
+          <td>${r.tier}</td>
+        `;
+        tbody.appendChild(tr);
+      });
+      document.getElementById("batch-table").classList.remove("hidden");
+    }
+
+    document.getElementById("btn-sample-72h").addEventListener("click", async () => {
+      const res = await fetch("/api/predict_batch", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ use_sample_72h: true }),
+      });
+      const data = await res.json();
+      if (res.ok) renderBatchResponse(data);
+    });
+
+    document.getElementById("csv-file-input").addEventListener("change", async (e) => {
+      if (!e.target.files.length) return;
+      const fd = new FormData();
+      fd.append("file", e.target.files[0]);
+      const res = await fetch("/api/predict_batch", { method: "POST", body: fd });
+      const data = await res.json();
+      if (res.ok) renderBatchResponse(data);
+    });
+  </script>
+</body>
+</html>

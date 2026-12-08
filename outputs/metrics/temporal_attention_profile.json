@@ -1,0 +1,218 @@
+[
+  {
+    "step_index": 0,
+    "lag_label": "t-23",
+    "hours_before_target": 23,
+    "mean_attn_all_test": 0.02599,
+    "mean_attn_commute_peaks": 0.02539,
+    "mean_attn_rain_events": 0.02743,
+    "mean_attn_weekend_leisure": 0.02934
+  },
+  {
+    "step_index": 1,
+    "lag_label": "t-22",
+    "hours_before_target": 22,
+    "mean_attn_all_test": 0.03131,
+    "mean_attn_commute_peaks": 0.0306,
+    "mean_attn_rain_events": 0.03288,
+    "mean_attn_weekend_leisure": 0.03489
+  },
+  {
+    "step_index": 2,
+    "lag_label": "t-21",
+    "hours_before_target": 21,
+    "mean_attn_all_test": 0.03587,
+    "mean_attn_commute_peaks": 0.03495,
+    "mean_attn_rain_events": 0.03789,
+    "mean_attn_weekend_leisure": 0.04024
+  },
+  {
+    "step_index": 3,
+    "lag_label": "t-20",
+    "hours_before_target": 20,
+    "mean_attn_all_test": 0.03906,
+    "mean_attn_commute_peaks": 0.03772,
+    "mean_attn_rain_events": 0.04171,
+    "mean_attn_weekend_leisure": 0.04447
+  },
+  {
+    "step_index": 4,
+    "lag_label": "t-19",
+    "hours_before_target": 19,
+    "mean_attn_all_test": 0.04111,
+    "mean_attn_commute_peaks": 0.03905,
+    "mean_attn_rain_events": 0.04444,
+    "mean_attn_weekend_leisure": 0.04712
+  },
+  {
+    "step_index": 5,
+    "lag_label": "t-18",
+    "hours_before_target": 18,
+    "mean_attn_all_test": 0.0424,
+    "mean_attn_commute_peaks": 0.03977,
+    "mean_attn_rain_events": 0.04621,
+    "mean_attn_weekend_leisure": 0.04823
+  },
+  {
+    "step_index": 6,
+    "lag_label": "t-17",
+    "hours_before_target": 17,
+    "mean_attn_all_test": 0.04322,
+    "mean_attn_commute_peaks": 0.04056,
+    "mean_attn_rain_events": 0.04731,
+    "mean_attn_weekend_leisure": 0.04821
+  },
+  {
+    "step_index": 7,
+    "lag_label": "t-16",
+    "hours_before_target": 16,
+    "mean_attn_all_test": 0.04375,
+    "mean_attn_commute_peaks": 0.04173,
+    "mean_attn_rain_events": 0.04809,
+    "mean_attn_weekend_leisure": 0.04729
+  },
+  {
+    "step_index": 8,
+    "lag_label": "t-15",
+    "hours_before_target": 15,
+    "mean_attn_all_test": 0.04409,
+    "mean_attn_commute_peaks": 0.04331,
+    "mean_attn_rain_events": 0.04851,
+    "mean_attn_weekend_leisure": 0.04554
+  },
+  {
+    "step_index": 9,
+    "lag_label": "t-14",
+    "hours_before_target": 14,
+    "mean_attn_all_test": 0.0443,
+    "mean_attn_commute_peaks": 0.04508,
+    "mean_attn_rain_events": 0.04843,
+    "mean_attn_weekend_leisure": 0.04309
+  },
+  {
+    "step_index": 10,
+    "lag_label": "t-13",
+    "hours_before_target": 13,
+    "mean_attn_all_test": 0.04442,
+    "mean_attn_commute_peaks": 0.04675,
+    "mean_attn_rain_events": 0.04793,
+    "mean_attn_weekend_leisure": 0.04053
+  },
+  {
+    "step_index": 11,
+    "lag_label": "t-12",
+    "hours_before_target": 12,
+    "mean_attn_all_test": 0.04446,
+    "mean_attn_commute_peaks": 0.04765,
+    "mean_attn_rain_events": 0.04726,
+    "mean_attn_weekend_leisure": 0.03869
+  },
+  {
+    "step_index": 12,
+    "lag_label": "t-11",
+    "hours_before_target": 11,
+    "mean_attn_all_test": 0.04444,
+    "mean_attn_commute_peaks": 0.04728,
+    "mean_attn_rain_events": 0.04652,
+    "mean_attn_weekend_leisure": 0.03781
+  },
+  {
+    "step_index": 13,
+    "lag_label": "t-10",
+    "hours_before_target": 10,
+    "mean_attn_all_test": 0.04436,
+    "mean_attn_commute_peaks": 0.04593,
+    "mean_attn_rain_events": 0.04581,
+    "mean_attn_weekend_leisure": 0.03757
+  },
+  {
+    "step_index": 14,
+    "lag_label": "t-9",
+    "hours_before_target": 9,
+    "mean_attn_all_test": 0.04423,
+    "mean_attn_commute_peaks": 0.04414,
+    "mean_attn_rain_events": 0.04489,
+    "mean_attn_weekend_leisure": 0.03774
+  },
+  {
+    "step_index": 15,
+    "lag_label": "t-8",
+    "hours_before_target": 8,
+    "mean_attn_all_test": 0.04406,
+    "mean_attn_commute_peaks": 0.04264,
+    "mean_attn_rain_events": 0.04394,
+    "mean_attn_weekend_leisure": 0.03852
+  },
+  {
+    "step_index": 16,
+    "lag_label": "t-7",
+    "hours_before_target": 7,
+    "mean_attn_all_test": 0.04386,
+    "mean_attn_commute_peaks": 0.04167,
+    "mean_attn_rain_events": 0.0429,
+    "mean_attn_weekend_leisure": 0.03997
+  },
+  {
+    "step_index": 17,
+    "lag_label": "t-6",
+    "hours_before_target": 6,
+    "mean_attn_all_test": 0.04363,
+    "mean_attn_commute_peaks": 0.04098,
+    "mean_attn_rain_events": 0.04188,
+    "mean_attn_weekend_leisure": 0.0416
+  },
+  {
+    "step_index": 18,
+    "lag_label": "t-5",
+    "hours_before_target": 5,
+    "mean_attn_all_test": 0.04339,
+    "mean_attn_commute_peaks": 0.04074,
+    "mean_attn_rain_events": 0.04067,
+    "mean_attn_weekend_leisure": 0.04271
+  },
+  {
+    "step_index": 19,
+    "lag_label": "t-4",
+    "hours_before_target": 4,
+    "mean_attn_all_test": 0.04314,
+    "mean_attn_commute_peaks": 0.04154,
+    "mean_attn_rain_events": 0.03908,
+    "mean_attn_weekend_leisure": 0.0432
+  },
+  {
+    "step_index": 20,
+    "lag_label": "t-3",
+    "hours_before_target": 3,
+    "mean_attn_all_test": 0.04292,
+    "mean_attn_commute_peaks": 0.04378,
+    "mean_attn_rain_events": 0.03713,
+    "mean_attn_weekend_leisure": 0.04348
+  },
+  {
+    "step_index": 21,
+    "lag_label": "t-2",
+    "hours_before_target": 2,
+    "mean_attn_all_test": 0.04269,
+    "mean_attn_commute_peaks": 0.04655,
+    "mean_attn_rain_events": 0.03534,
+    "mean_attn_weekend_leisure": 0.0438
+  },
+  {
+    "step_index": 22,
+    "lag_label": "t-1",
+    "hours_before_target": 1,
+    "mean_attn_all_test": 0.04227,
+    "mean_attn_commute_peaks": 0.04749,
+    "mean_attn_rain_events": 0.03312,
+    "mean_attn_weekend_leisure": 0.04381
+  },
+  {
+    "step_index": 23,
+    "lag_label": "t (Current)",
+    "hours_before_target": 0,
+    "mean_attn_all_test": 0.04102,
+    "mean_attn_commute_peaks": 0.04471,
+    "mean_attn_rain_events": 0.03061,
+    "mean_attn_weekend_leisure": 0.04216
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "feature": "seasons",
+    "category": "Winter",
+    "row_count": 2160,
+    "percentage": 24.66,
+    "target_mean": 225.54,
+    "target_median": 203.0,
+    "target_std": 150.37,
+    "target_max": 937
+  },
+  {
+    "feature": "seasons",
+    "category": "Spring",
+    "row_count": 2208,
+    "percentage": 25.21,
+    "target_mean": 730.03,
+    "target_median": 583.0,
+    "target_std": 621.51,
+    "target_max": 3251
+  },
+  {
+    "feature": "seasons",
+    "category": "Summer",
+    "row_count": 2208,
+    "percentage": 25.21,
+    "target_mean": 1034.07,
+    "target_median": 905.5,
+    "target_std": 690.24,
+    "target_max": 3556
+  },
+  {
+    "feature": "seasons",
+    "category": "Autumn",
+    "row_count": 2184,
+    "percentage": 24.93,
+    "target_mean": 819.6,
+    "target_median": 763.5,
+    "target_std": 651.09,
+    "target_max": 3298
+  },
+  {
+    "feature": "holiday",
+    "category": "Holiday",
+    "row_count": 432,
+    "percentage": 4.93,
+    "target_mean": 499.76,
+    "target_median": 240.0,
+    "target_std": 570.77,
+    "target_max": 2400
+  },
+  {
+    "feature": "holiday",
+    "category": "No Holiday",
+    "row_count": 8328,
+    "percentage": 95.07,
+    "target_mean": 715.23,
+    "target_median": 524.5,
+    "target_std": 646.88,
+    "target_max": 3556
+  },
+  {
+    "feature": "functioning_day",
+    "category": "No",
+    "row_count": 295,
+    "percentage": 3.37,
+    "target_mean": 0.0,
+    "target_median": 0.0,
+    "target_std": 0.0,
+    "target_max": 0
+  },
+  {
+    "feature": "functioning_day",
+    "category": "Yes",
+    "row_count": 8465,
+    "percentage": 96.63,
+    "target_mean": 729.16,
+    "target_median": 542.0,
+    "target_std": 642.35,
+    "target_max": 3556
+  },
+  {
+    "feature": "day_regime",
+    "category": "Weekend / Holiday",
+    "row_count": 2832,
+    "percentage": 32.33,
+    "target_mean": 654.3,
+    "target_median": 435.0,
+    "target_std": 606.31,
+    "target_max": 2514
+  },
+  {
+    "feature": "day_regime",
+    "category": "Workday",
+    "row_count": 5928,
+    "percentage": 67.67,
+    "target_mean": 728.63,
+    "target_median": 544.5,
+    "target_std": 661.38,
+    "target_max": 3556
+  }
+]

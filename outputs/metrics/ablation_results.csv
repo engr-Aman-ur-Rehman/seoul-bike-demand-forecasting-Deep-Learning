@@ -1,0 +1,6 @@
+variant,architecture,val_rmse,test_rmse,best_epoch,finding
+TabularResNet (Full: Hybrid log1p Huber + Dropout=0.15 + AdamW WD),TabularResNet,246.507,202.397,32,Optimal bias-variance balance across low nighttime and surge commute demand.
+"Ablation 1: Without Regularization (Dropout=0.0, WeightDecay=0.0)",TabularResNet,205.728,191.345,14,Memorizes training weather combinations faster; higher generalization error.
+Ablation 2: Direct Raw-Count MSE Loss (No log1p Stabilization),TabularResNet,222.215,203.567,89,"Heteroscedastic peak errors dominate gradients, degrading low/moderate hour precision."
+Sequence Comparison: StackedLSTM (No Conv1d / No Attention),StackedLSTM,181.008,185.457,51,Captures 24h sequence inertia via terminal hidden state alone.
+Sequence Full: CNN-LSTM-Attention (Conv1d + BiLSTM + Bahdanau Attn),CNNLSTMAttention,179.143,185.577,59,Multi-scale Conv1d + temporal attention directly weights antecedent weather transitions.

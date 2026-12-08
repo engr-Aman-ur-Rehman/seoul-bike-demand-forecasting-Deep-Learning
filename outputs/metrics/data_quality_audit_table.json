@@ -1,0 +1,38 @@
+[
+  {
+    "check_category": "Missing / Null Cells",
+    "affected_rows": 0,
+    "pct_of_dataset": 0.0,
+    "finding_and_action": "Zero explicit NaNs across all 14 attributes; no listwise deletion needed."
+  },
+  {
+    "check_category": "Temporal Continuity & Duplicates",
+    "affected_rows": 0,
+    "pct_of_dataset": 0.0,
+    "finding_and_action": "Exact 8,760 continuous hourly observations (365 days x 24h), 0 duplicate timestamps."
+  },
+  {
+    "check_category": "Non-Functioning Closures (Structural Zeros)",
+    "affected_rows": 295,
+    "pct_of_dataset": 3.37,
+    "finding_and_action": "100% of Functioning Day='No' rows have 0 rentals; 0% of 'Yes' rows have 0 rentals. Handled via deterministic operational gate."
+  },
+  {
+    "check_category": "Zero Relative Humidity Sensor Glitch",
+    "affected_rows": 17,
+    "pct_of_dataset": 0.19,
+    "finding_and_action": "Humidity=0% in May 2018 despite valid Temp & Dew Point; reconstructed via Magnus-Tetens equation (mean ~55% RH)."
+  },
+  {
+    "check_category": "Visibility Ceiling Truncation (2000 x 10m)",
+    "affected_rows": 2245,
+    "pct_of_dataset": 25.63,
+    "finding_and_action": "Optical sensor caps clear-air visibility at 20 km; captured via binary ceiling indicator."
+  },
+  {
+    "check_category": "Severe Collinearity (Temp vs. Dew Point)",
+    "affected_rows": 8760,
+    "pct_of_dataset": 100.0,
+    "finding_and_action": "Pearson r=0.9128 (VIF>10); resolved by engineering Dew Point Depression (T - Td) and dropping raw Td."
+  }
+]

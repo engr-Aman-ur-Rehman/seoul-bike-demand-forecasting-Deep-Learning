@@ -1,0 +1,8 @@
+model,display_name,family,parameters,checkpoint_size_kb,training_time_sec,single_inference_ms,batch24_inference_ms
+SeasonalNaive,Seasonal-Hourly Naive,Classical Baseline,0,792.71,0.0049,2.2057,4.0718
+RidgeRegression,Ridge Regression (L2),Classical Baseline,34,792.71,0.0037,0.0436,0.0443
+HistGradientBoosting,HistGradientBoosting,Classical Baseline,0,792.71,1.8837,3.3516,3.0433
+DeepMLP,DeepMLP (PyTorch),PyTorch Tabular DL,15169,68.68,12.494,0.347,0.3334
+TabularResNet,TabularResNet (PyTorch),PyTorch Tabular DL,19265,82.27,20.578,0.3438,0.3784
+StackedLSTM,StackedLSTM 24h (PyTorch),PyTorch Sequence DL,129697,512.03,82.884,0.6651,1.6462
+CNNLSTMAttention,CNN-LSTM-Attention 24h (PyTorch),PyTorch Sequence DL,126353,508.17,141.006,1.5846,2.7918

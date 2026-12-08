@@ -1,0 +1,167 @@
+[
+  {
+    "feature": "hour_sin",
+    "mean_abs_shap_bikes": 219.807,
+    "mean_signed_shap_bikes": 19.303
+  },
+  {
+    "feature": "temperature_c",
+    "mean_abs_shap_bikes": 149.383,
+    "mean_signed_shap_bikes": 9.966
+  },
+  {
+    "feature": "hour_sin_k2",
+    "mean_abs_shap_bikes": 136.986,
+    "mean_signed_shap_bikes": -24.288
+  },
+  {
+    "feature": "month_cos",
+    "mean_abs_shap_bikes": 99.801,
+    "mean_signed_shap_bikes": -10.752
+  },
+  {
+    "feature": "humidity_pct",
+    "mean_abs_shap_bikes": 94.421,
+    "mean_signed_shap_bikes": 8.503
+  },
+  {
+    "feature": "season_autumn",
+    "mean_abs_shap_bikes": 81.786,
+    "mean_signed_shap_bikes": -8.051
+  },
+  {
+    "feature": "month_sin",
+    "mean_abs_shap_bikes": 75.505,
+    "mean_signed_shap_bikes": 5.068
+  },
+  {
+    "feature": "hour_cos_k3",
+    "mean_abs_shap_bikes": 71.201,
+    "mean_signed_shap_bikes": 7.584
+  },
+  {
+    "feature": "season_summer",
+    "mean_abs_shap_bikes": 62.317,
+    "mean_signed_shap_bikes": 2.146
+  },
+  {
+    "feature": "hour_cos_k2",
+    "mean_abs_shap_bikes": 46.981,
+    "mean_signed_shap_bikes": 0.603
+  },
+  {
+    "feature": "is_morning_rush",
+    "mean_abs_shap_bikes": 43.139,
+    "mean_signed_shap_bikes": -5.107
+  },
+  {
+    "feature": "hour_cos",
+    "mean_abs_shap_bikes": 40.988,
+    "mean_signed_shap_bikes": 6.654
+  },
+  {
+    "feature": "solar_radiation_mj",
+    "mean_abs_shap_bikes": 39.686,
+    "mean_signed_shap_bikes": 2.917
+  },
+  {
+    "feature": "log_rainfall",
+    "mean_abs_shap_bikes": 39.39,
+    "mean_signed_shap_bikes": -2.778
+  },
+  {
+    "feature": "hour_cos_k4",
+    "mean_abs_shap_bikes": 38.578,
+    "mean_signed_shap_bikes": 4.832
+  },
+  {
+    "feature": "season_spring",
+    "mean_abs_shap_bikes": 37.499,
+    "mean_signed_shap_bikes": -1.601
+  },
+  {
+    "feature": "is_weekend",
+    "mean_abs_shap_bikes": 33.606,
+    "mean_signed_shap_bikes": 9.343
+  },
+  {
+    "feature": "hour_sin_k4",
+    "mean_abs_shap_bikes": 31.522,
+    "mean_signed_shap_bikes": -7.195
+  },
+  {
+    "feature": "is_daylight",
+    "mean_abs_shap_bikes": 31.085,
+    "mean_signed_shap_bikes": -1.656
+  },
+  {
+    "feature": "hour_sin_k3",
+    "mean_abs_shap_bikes": 24.183,
+    "mean_signed_shap_bikes": -0.572
+  },
+  {
+    "feature": "is_raining",
+    "mean_abs_shap_bikes": 17.172,
+    "mean_signed_shap_bikes": -1.793
+  },
+  {
+    "feature": "is_leisure_peak",
+    "mean_abs_shap_bikes": 14.925,
+    "mean_signed_shap_bikes": -7.235
+  },
+  {
+    "feature": "dow_sin",
+    "mean_abs_shap_bikes": 14.501,
+    "mean_signed_shap_bikes": -1.622
+  },
+  {
+    "feature": "dow_cos",
+    "mean_abs_shap_bikes": 13.731,
+    "mean_signed_shap_bikes": -1.485
+  },
+  {
+    "feature": "visibility_10m",
+    "mean_abs_shap_bikes": 13.35,
+    "mean_signed_shap_bikes": -4.847
+  },
+  {
+    "feature": "wind_speed_ms",
+    "mean_abs_shap_bikes": 11.635,
+    "mean_signed_shap_bikes": -2.532
+  },
+  {
+    "feature": "log_snowfall",
+    "mean_abs_shap_bikes": 8.735,
+    "mean_signed_shap_bikes": -5.975
+  },
+  {
+    "feature": "visibility_capped_flag",
+    "mean_abs_shap_bikes": 6.633,
+    "mean_signed_shap_bikes": -1.013
+  },
+  {
+    "feature": "is_holiday",
+    "mean_abs_shap_bikes": 5.939,
+    "mean_signed_shap_bikes": 4.386
+  },
+  {
+    "feature": "is_evening_rush",
+    "mean_abs_shap_bikes": 5.392,
+    "mean_signed_shap_bikes": 2.746
+  },
+  {
+    "feature": "is_functioning",
+    "mean_abs_shap_bikes": 3.821,
+    "mean_signed_shap_bikes": 3.821
+  },
+  {
+    "feature": "is_snowing",
+    "mean_abs_shap_bikes": 0.54,
+    "mean_signed_shap_bikes": 0.304
+  },
+  {
+    "feature": "humidity_imputed_flag",
+    "mean_abs_shap_bikes": 0.518,
+    "mean_signed_shap_bikes": -0.518
+  }
+]

@@ -1,0 +1,11 @@
+feature,category,row_count,percentage,target_mean,target_median,target_std,target_max
+seasons,Winter,2160,24.66,225.54,203.0,150.37,937
+seasons,Spring,2208,25.21,730.03,583.0,621.51,3251
+seasons,Summer,2208,25.21,1034.07,905.5,690.24,3556
+seasons,Autumn,2184,24.93,819.6,763.5,651.09,3298
+holiday,Holiday,432,4.93,499.76,240.0,570.77,2400
+holiday,No Holiday,8328,95.07,715.23,524.5,646.88,3556
+functioning_day,No,295,3.37,0.0,0.0,0.0,0
+functioning_day,Yes,8465,96.63,729.16,542.0,642.35,3556
+day_regime,Weekend / Holiday,2832,32.33,654.3,435.0,606.31,2514
+day_regime,Workday,5928,67.67,728.63,544.5,661.38,3556

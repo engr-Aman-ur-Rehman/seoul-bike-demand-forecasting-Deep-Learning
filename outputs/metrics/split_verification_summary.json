@@ -1,0 +1,44 @@
+[
+  {
+    "split": "train",
+    "row_count": 6048,
+    "pct_total": 69.04,
+    "functioning_yes": 5801,
+    "functioning_no": 247,
+    "target_mean": 706.39,
+    "target_median": 486.0,
+    "target_std": 656.52,
+    "winter_rows": 1512,
+    "spring_rows": 1512,
+    "summer_rows": 1512,
+    "autumn_rows": 1512
+  },
+  {
+    "split": "val",
+    "row_count": 1152,
+    "pct_total": 13.15,
+    "functioning_yes": 1152,
+    "functioning_no": 0,
+    "target_mean": 699.93,
+    "target_median": 497.5,
+    "target_std": 624.58,
+    "winter_rows": 288,
+    "spring_rows": 288,
+    "summer_rows": 288,
+    "autumn_rows": 288
+  },
+  {
+    "split": "test",
+    "row_count": 1560,
+    "pct_total": 17.81,
+    "functioning_yes": 1512,
+    "functioning_no": 48,
+    "target_mean": 701.13,
+    "target_median": 571.0,
+    "target_std": 614.42,
+    "winter_rows": 360,
+    "spring_rows": 408,
+    "summer_rows": 408,
+    "autumn_rows": 384
+  }
+]
